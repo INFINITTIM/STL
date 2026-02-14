@@ -1,0 +1,8 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="MyString/MyString.vcxproj" Id="95280cc1-2a49-4198-aef7-0dff92209c81" />
+  <Project Path="MyStringTests/MyStringTests.vcxproj" Id="a1548819-f38e-4fc5-bcdc-000ba83049de" />
+</Solution>
